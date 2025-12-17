@@ -1,0 +1,31 @@
+# # dataset
+dataset/
+
+# Python / Virtual Environment
+myenv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# # python cache
+__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset & Large Files
+dataset/
+
+# Model Weights / Checkpoints
+*.pth
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs / Temp
+*.log
